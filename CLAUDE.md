@@ -97,9 +97,8 @@ página más reciente y completa y funciona como plantilla:
     <meta property="og:image" content="https://cardiolopezclemente.com/img/og.jpg">
 
     <link rel="stylesheet" href="../style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="preload" href="/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 
     <!-- JSON-LD: bloques separados, uno por schema -->
 
@@ -189,7 +188,12 @@ servicios, «Motivos de consulta» para motivos.
   subcarpetas, `/img/logo.webp` en el 404).
 - La `cta-movil` (barra flotante Llamar / Pedir cita) va justo antes de `</body>`,
   solo en motivos y servicios. Artículos y pruebas no la llevan.
-- Toda `<img>` lleva `width`, `height`, `alt` y `loading="lazy"`. Sin excepción.
+- Toda `<img>` lleva `width`, `height`, `alt` y `loading="lazy"`, **salvo la imagen principal
+  de la página** (la primera después de `</nav>`, que es el LCP): esa lleva
+  `fetchpriority="high"` y **no** `loading="lazy"`. Una sola por página.
+- Fuentes autoalojadas en `/fonts/` (woff2, subset latin) con `@font-face` al inicio de
+  `style.css`. **No cargar Google Fonts externo** (bloquea el render ~700 ms y envía la IP
+  del visitante a Google).
 
 ### CTA final — patrón fijo
 

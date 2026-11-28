@@ -18,9 +18,8 @@
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="stylesheet" href="../style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="preload" href="/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 
     <script type="application/ld+json">
     {
@@ -194,7 +193,7 @@
         .ig-promo-icon svg { width: 32px; height: 32px; color: white; }
         .ig-promo-body { flex: 1; }
 
-        .ig-promo-label {
+        .ig-promo .ig-promo-label {
             font-size: 0.72rem;
             font-weight: 600;
             text-transform: uppercase;
@@ -204,7 +203,7 @@
             display: block;
         }
 
-        .ig-promo-title {
+        .ig-promo .ig-promo-title {
             font-family: var(--font-display);
             font-weight: 600;
             font-size: 1.4rem;
@@ -214,7 +213,7 @@
             line-height: 1.2;
         }
 
-        .ig-promo-desc { font-size: 0.92rem; color: rgba(255,255,255,0.6); margin: 0; line-height: 1.55; }
+        .ig-promo .ig-promo-desc { font-size: 0.92rem; color: rgba(255,255,255,0.6); margin: 0; line-height: 1.55; }
 
         .ig-promo-arrow {
             flex-shrink: 0;
@@ -291,7 +290,7 @@
 <section class="section container">
     <div class="service-content">
 
-        <img loading="lazy" width="1294" height="702" src="../img/serv-holter.webp"
+        <img fetchpriority="high" width="1294" height="702" src="../img/serv-holter.webp"
              alt="Dispositivo Holter de ECG con electrodos — prueba de 24 horas en Elche"
              class="prueba-img"
              onerror="this.style.display='none';">

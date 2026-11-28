@@ -18,9 +18,8 @@
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="stylesheet" href="../style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="preload" href="/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 
     <script type="application/ld+json">
     {
@@ -200,7 +199,7 @@
         .ig-promo-icon svg { width: 32px; height: 32px; color: white; }
         .ig-promo-body { flex: 1; }
 
-        .ig-promo-label {
+        .ig-promo .ig-promo-label {
             font-size: 0.72rem;
             font-weight: 600;
             text-transform: uppercase;
@@ -210,7 +209,7 @@
             display: block;
         }
 
-        .ig-promo-title {
+        .ig-promo .ig-promo-title {
             font-family: var(--font-display);
             font-weight: 600;
             font-size: 1.4rem;
@@ -220,7 +219,7 @@
             line-height: 1.2;
         }
 
-        .ig-promo-desc { font-size: 0.92rem; color: rgba(255,255,255,0.6); margin: 0; line-height: 1.55; }
+        .ig-promo .ig-promo-desc { font-size: 0.92rem; color: rgba(255,255,255,0.6); margin: 0; line-height: 1.55; }
 
         .ig-promo-arrow {
             flex-shrink: 0;
@@ -303,7 +302,7 @@
              clinical room, warm neutral tones,
              no people, no text, horizontal
              ══════════════════════════════════ -->
-        <img loading="lazy" width="1321" height="707" src="../img/prueba-esfuerzo.webp"
+        <img fetchpriority="high" width="1321" height="707" src="../img/prueba-esfuerzo.webp"
              alt="Cinta de correr para prueba de esfuerzo cardíaca en Elche"
              class="prueba-img"
              onerror="this.style.display='none';">
@@ -367,7 +366,7 @@
         </div>
 
         <h2 class="section-title">¿Cuándo se solicita?</h2>
-        <p>Está indicada ante dolor torácico o disnea con el esfuerzo, síncope o mareo durante el ejercicio, estudio de arritmias que empeoran con la actividad, valoración previa a inicio de ejercicio intenso en personas con factores de riesgo, y seguimiento tras un evento coronario o intervención cardíaca. También se utiliza como parte de la valoración en reconocimientos cardiológicos deportivos.</p>
+        <p>Está indicada ante dolor torácico o disnea con el esfuerzo, síncope o mareo durante el ejercicio, estudio de arritmias que empeoran con la actividad, valoración previa a inicio de ejercicio intenso en personas con factores de riesgo, y seguimiento tras un evento coronario o intervención cardíaca. También se utiliza como parte de la valoración en reconocimientos cardiológicos deportivos. Si quieres saber cuánto ejercicio es recomendable para tu corazón y cuándo conviene hacerte esta prueba antes de empezar, lo explicamos en nuestro artículo sobre <a href="/articulos/ejercicio-corazon">ejercicio y corazón</a>.</p>
 
         <h2 class="section-title">Prepárate para la prueba</h2>
 

@@ -18,9 +18,8 @@
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="stylesheet" href="../style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="preload" href="/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 
     <script type="application/ld+json">
     {
@@ -223,7 +222,7 @@
              IMAGEN: ../img/mot-colesterol.webp
              Tubos de analítica, 800×380px
              ══════════════════════════════ -->
-        <img loading="lazy" width="1296" height="674" src="../img/mot-colesterol.webp"
+        <img fetchpriority="high" width="1296" height="674" src="../img/mot-colesterol.webp"
              alt="Análisis de sangre para valorar el perfil lipídico y el colesterol"
              class="motivo-img"
              onerror="this.style.display='none';">
@@ -352,6 +351,7 @@
             <h3>Tratamiento farmacológico: las estatinas</h3>
             <p>Las estatinas son los fármacos más eficaces, seguros y estudiados para reducir el LDL. Bloquean su producción en el hígado y pueden reducirlo entre un 30–50%. Son necesarias cuando los cambios de estilo de vida no alcanzan los objetivos según el riesgo — especialmente en prevención secundaria (infarto, ictus, enfermedad arterial previos) o riesgo alto/muy alto.</p>
             <p><strong>Sobre los efectos secundarios:</strong> las estatinas son seguras y bien toleradas en la inmensa mayoría. El dolor muscular real causado por estatinas ocurre en torno al 5–10% de los pacientes; la miopatía grave es muy rara (&lt;0,1%). Muchos síntomas atribuidos a estatinas son en realidad independientes del fármaco, como muestran los estudios cruzados con placebo. Si tienes síntomas, coméntalo con tu médico antes de suspender el tratamiento — hay varias estrategias disponibles. En prevención secundaria o riesgo alto, el beneficio supera ampliamente cualquier riesgo.</p>
+            <p>Si ya has pasado por un infarto, en nuestro artículo sobre <a href="/articulos/despues-de-un-infarto">la recuperación después de un infarto</a> explicamos por qué el objetivo de LDL es más estricto y qué otros cambios acompañan al alta.</p>
             <p><a href="https://www.instagram.com/p/DVEkow6CJcO/" target="_blank" style="color: var(--rojo); font-weight: 600;">📸 ¿Estatinas sí o no? El debate explicado en Instagram →</a></p>
         </div>
 

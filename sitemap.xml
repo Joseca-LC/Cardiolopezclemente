@@ -184,6 +184,18 @@
         <changefreq>yearly</changefreq>
         <priority>0.7</priority>
     </url>
+    <url>
+        <loc>https://cardiolopezclemente.com/articulos/despues-de-un-infarto</loc>
+        <lastmod>2026-11-28</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://cardiolopezclemente.com/articulos/ejercicio-corazon</loc>
+        <lastmod>2026-11-28</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.7</priority>
+    </url>
 
     <!-- BLOG: PRUEBAS MÉDICAS -->
     <url>

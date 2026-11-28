@@ -18,9 +18,8 @@
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="stylesheet" href="../style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="preload" href="/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 
     <script type="application/ld+json">
     {
@@ -348,7 +347,7 @@
              IMAGEN: ../img/mot-dolor.webp
              Estetoscopio editorial, 800×380px
              ══════════════════════════════ -->
-        <img loading="lazy" width="1320" height="681" src="../img/mot-dolor.webp"
+        <img fetchpriority="high" width="1320" height="681" src="../img/mot-dolor.webp"
              alt="Estetoscopio, valoración del dolor torácico por cardiólogo en Elche"
              class="motivo-img"
              onerror="this.style.display='none';">
@@ -571,6 +570,8 @@
             <li><strong>Analítica de sangre:</strong> Troponinas (daño cardíaco), dímero D (embolia pulmonar), hemograma, función renal y otros marcadores según la sospecha.</li>
             <li><strong>Otras pruebas según sospecha:</strong> Prueba de esfuerzo, TAC coronario, cateterismo cardíaco, TAC de tórax, radiografía, espirometría o endoscopia digestiva. El médico decide qué pruebas son necesarias en cada caso.</li>
         </ul>
+
+        <p>Si las pruebas confirman un infarto de miocardio, el seguimiento no termina con el alta: en nuestro artículo sobre <a href="/articulos/despues-de-un-infarto">la recuperación después de un infarto</a> explicamos qué cambia en los meses siguientes.</p>
 
         <h2 class="section-title">¿Cuándo consultar al cardiólogo?</h2>
         <p>Consulta si presentas cualquiera de los signos de alarma mencionados, si tienes dolor torácico recurrente aunque sea leve, si el dolor aparece con el esfuerzo, si limita tus actividades, o simplemente si tienes dolor en el pecho y no sabes a qué se debe.</p>

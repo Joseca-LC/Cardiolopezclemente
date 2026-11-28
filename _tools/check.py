@@ -182,9 +182,16 @@ for f in paginas:
     for img in re.findall(r"<img[^>]*>", docs[f]):
         if "logo.webp" in img:
             continue
-        falta = [a for a in ("width=", "height=", "alt=", "loading=") if a not in img]
+        # La imagen principal (LCP) va con fetchpriority="high" en lugar de loading="lazy"
+        req = ("width=", "height=", "alt=") + (() if 'fetchpriority="high"' in img else ("loading=",))
+        falta = [a for a in req if a not in img]
         if falta:
             E(f, f"<img> sin {', '.join(x.rstrip('=') for x in falta)}: {img[:70]}...")
+    n_hi = docs[f].count('fetchpriority="high"')
+    if n_hi > 1:
+        E(f, f'{n_hi} imágenes con fetchpriority="high": solo debe llevarlo la principal')
+    if "fonts.googleapis.com" in docs[f]:
+        E(f, "carga Google Fonts externo: las fuentes están autoalojadas en /fonts/")
 
 for i in sorted(glob.glob("img/*")):
     if os.path.isfile(i) and not i.endswith(".md"):

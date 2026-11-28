@@ -18,9 +18,8 @@
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="stylesheet" href="../style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="preload" href="/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 
     <script type="application/ld+json">
     {
@@ -349,17 +348,17 @@
             box-shadow: 0 10px 26px rgba(0,0,0,0.35);
         }
 
-        .ig-promo-label {
+        .ig-promo .ig-promo-label {
             font-size: 0.7rem;
             font-weight: 600;
             text-transform: uppercase;
             letter-spacing: 0.14em;
-            color: rgba(255,255,255,0.4);
+            color: rgba(255,255,255,0.68);
             margin-bottom: 7px;
             display: block;
         }
 
-        .ig-promo-title {
+        .ig-promo .ig-promo-title {
             font-family: var(--font-display);
             font-weight: 600;
             font-size: 1.3rem;
@@ -369,9 +368,9 @@
             line-height: 1.2;
         }
 
-        .ig-promo-desc {
+        .ig-promo .ig-promo-desc {
             font-size: 0.9rem;
-            color: rgba(255,255,255,0.55);
+            color: rgba(255,255,255,0.78);
             margin: 0;
             line-height: 1.5;
         }
@@ -466,7 +465,7 @@
 <section class="section container">
     <div class="service-content">
 
-        <img loading="lazy" width="1600" height="893" src="../img/blog-tension.webp"
+        <img fetchpriority="high" width="1600" height="893" src="../img/blog-tension.webp"
              alt="Tensiómetro de brazo mostrando una lectura de presión arterial" class="articulo-img"
              onerror="this.style.display='none';">
 

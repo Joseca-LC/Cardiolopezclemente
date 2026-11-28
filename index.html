@@ -18,9 +18,8 @@
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="preload" href="/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 
     <style>
         /* ══════════════════════════════════
@@ -258,7 +257,7 @@
     <section id="sobre-mi" class="section container">
         <div class="bio-flex">
             <div class="bio-img">
-                <img loading="lazy" width="1000" height="1458" src="img/perfil.webp" alt="Dr. José Carlos López Clemente, cardiólogo en Elche">
+                <img fetchpriority="high" width="1000" height="1458" src="img/perfil.webp" alt="Dr. José Carlos López Clemente, cardiólogo en Elche">
             </div>
             <div class="bio-text">
                 <h2 class="section-title">Sobre mí</h2>
@@ -586,6 +585,18 @@
                         <span class="category-tag">Nutrición</span>
                         <h3>Sal y tensión arterial</h3>
                         <p>Cuánta reducirla, de dónde viene realmente y cuánto baja tu tensión al conseguirlo.</p>
+                        <span class="read-more">Leer artículo →</span>
+                    </a>
+                    <a href="/articulos/despues-de-un-infarto" class="article-card">
+                        <span class="category-tag">Recuperación</span>
+                        <h3>Después de un infarto</h3>
+                        <p>Medicación al alta, rehabilitación cardíaca, vuelta a la actividad y señales de alarma.</p>
+                        <span class="read-more">Leer artículo →</span>
+                    </a>
+                    <a href="/articulos/ejercicio-corazon" class="article-card">
+                        <span class="category-tag">Prevención</span>
+                        <h3>Ejercicio y corazón</h3>
+                        <p>Cuánto necesitas, qué tipo es más beneficioso y cuándo revisarte antes de empezar.</p>
                         <span class="read-more">Leer artículo →</span>
                     </a>
                 </div>

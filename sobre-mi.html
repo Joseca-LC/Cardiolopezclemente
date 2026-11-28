@@ -18,9 +18,8 @@
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="preload" href="/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 
     <script type="application/ld+json">
     {
@@ -229,7 +228,7 @@
 <section class="section container">
     <div class="bio-flex">
         <div class="bio-img">
-            <img loading="lazy" width="1000" height="1458" src="img/perfil.webp" alt="Dr. José Carlos López Clemente, cardiólogo en Elche">
+            <img fetchpriority="high" width="1000" height="1458" src="img/perfil.webp" alt="Dr. José Carlos López Clemente, cardiólogo en Elche">
         </div>
         <div class="bio-text">
             <h2 class="section-title">Filosofía profesional</h2>
