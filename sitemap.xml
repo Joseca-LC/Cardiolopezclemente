@@ -209,6 +209,13 @@
         <priority>0.7</priority>
     </url>
 
+    <url>
+        <loc>https://cardiolopezclemente.com/articulos/corazon-festivo-alcohol-navidad</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
     <!-- BLOG: PRUEBAS MÉDICAS -->
     <url>
         <loc>https://cardiolopezclemente.com/pruebas/ecg</loc>

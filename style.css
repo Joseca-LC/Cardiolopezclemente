@@ -1370,6 +1370,44 @@ footer p strong {
 /* =========================================
    23. CTA FLOTANTE MÓVIL (motivos y servicios)
    ========================================= */
+/* =========================================
+   CTA EN LÍNEA (dentro de artículos)
+   Recuadro de cita a mitad de texto en los artículos con más tráfico.
+   ========================================= */
+.cta-inline {
+    background: var(--crema);
+    border: 1px solid var(--gris-200);
+    border-left: 4px solid var(--rojo);
+    border-radius: 0 var(--radius-md) var(--radius-md) 0;
+    padding: 24px 28px;
+    margin: 36px 0 44px;
+}
+
+.cta-inline .cta-inline-title {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: var(--negro);
+    margin: 0 0 8px;
+}
+
+.cta-inline p {
+    margin: 0 0 18px;
+    color: var(--gris-700);
+    line-height: 1.7;
+}
+
+.cta-inline .cta-inline-btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+@media (max-width: 600px) {
+    .cta-inline { padding: 20px; }
+    .cta-inline .cta-inline-btns a { width: 100%; justify-content: center; }
+}
+
 .cta-movil { display: none; }
 
 @media (max-width: 768px) {

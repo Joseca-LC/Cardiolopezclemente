@@ -424,3 +424,5 @@ Las páginas legales **no** van al sitemap (son `noindex`).
 - El NAP del footer, en ningún carácter.
 - El `@id` `#physician` y `#website` de los JSON-LD: son las anclas del grafo.
 - `consent.js` salvo que cambie la política de cookies o los eventos de conversión.
+
+- **Recuadro de cita en línea (`.cta-inline`, en `style.css`):** a mitad de texto en los artículos con más tráfico (taquicardia en reposo, tensión arterial por edad). Título que nombre Elche, una frase con "60 minutos" y dos botones: Doctoralia (`btn-main`) y teléfono (`btn-sub`, `tel:+34662637540`). Uno por artículo como máximo, después del bloque de alarma.
